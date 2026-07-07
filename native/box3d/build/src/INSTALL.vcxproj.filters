@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\build\CMakeFiles\44e69717e75da47fbf2a35d69a3a0d3d\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{CE016C9E-59E0-373E-8063-3C8549478985}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

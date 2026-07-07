@@ -1,0 +1,5 @@
+D:/Michael/Desktop/APIProject/FoxEngine/native/box3d/build/CMakeFiles/INSTALL.dir
+D:/Michael/Desktop/APIProject/FoxEngine/native/box3d/build/CMakeFiles/ALL_BUILD.dir
+D:/Michael/Desktop/APIProject/FoxEngine/native/box3d/build/CMakeFiles/ZERO_CHECK.dir
+D:/Michael/Desktop/APIProject/FoxEngine/native/box3d/build/src/CMakeFiles/box3d.dir
+D:/Michael/Desktop/APIProject/FoxEngine/native/box3d/build/src/CMakeFiles/INSTALL.dir

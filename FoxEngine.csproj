@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="tools\**\*.cs" />
+    <Compile Remove="FoxEngine.UI\bin\**\*.cs" />
+    <Compile Remove="FoxEngine.UI\obj\**\*.cs" />
+    <Compile Remove="FoxEngine.UI.Renderer2D\bin\**\*.cs" />
+    <Compile Remove="FoxEngine.UI.Renderer2D\obj\**\*.cs" />
+    <Compile Remove="FoxEngine.Renderer3D\bin\**\*.cs" />
+    <Compile Remove="FoxEngine.Renderer3D\obj\**\*.cs" />
+    <EmbeddedResource Remove="tools\**" />
+    <EmbeddedResource Remove="FoxEngine.UI\bin\**" />
+    <EmbeddedResource Remove="FoxEngine.UI\obj\**" />
+    <EmbeddedResource Remove="FoxEngine.UI.Renderer2D\bin\**" />
+    <EmbeddedResource Remove="FoxEngine.UI.Renderer2D\obj\**" />
+    <EmbeddedResource Remove="FoxEngine.Renderer3D\bin\**" />
+    <EmbeddedResource Remove="FoxEngine.Renderer3D\obj\**" />
+    <None Remove="tools\**" />
+    <None Remove="FoxEngine.UI\bin\**" />
+    <None Remove="FoxEngine.UI\obj\**" />
+    <None Remove="FoxEngine.UI.Renderer2D\bin\**" />
+    <None Remove="FoxEngine.UI.Renderer2D\obj\**" />
+    <None Remove="FoxEngine.Renderer3D\bin\**" />
+    <None Remove="FoxEngine.Renderer3D\obj\**" />
+  </ItemGroup>
+
+  <ItemGroup Condition="Exists('native\box3d\build\bin\Release\box3d.dll')">
+    <None Include="native\box3d\build\bin\Release\box3d.dll" CopyToOutputDirectory="PreserveNewest" Link="box3d.dll" />
+  </ItemGroup>
+</Project>

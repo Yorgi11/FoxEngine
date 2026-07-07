@@ -1,0 +1,302 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\aabb.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\arena_allocator.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\bitset.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\block_allocator.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\body.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\broad_phase.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\capsule.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\compound.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\constraint_graph.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\contact.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\contact_solver.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\convex_manifold.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\core.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\distance.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\distance_joint.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\dynamic_tree.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\height_field.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\hull.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\id_pool.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\island.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\joint.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\manifold.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\math_functions.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\mesh.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\mesh_contact.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\motor_joint.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\mover.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\parallel_for.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\parallel_joint.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\physics_world.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\prismatic_joint.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\recording.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\recording_replay.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\world_snapshot.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\revolute_joint.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\scheduler.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\sensor.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\shape.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\simd.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\solver.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\solver_set.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\sphere.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\spherical_joint.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\table.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\timer.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\triangle_manifold.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\types.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\weld_joint.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\wheel_joint.c">
+      <Filter>src</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\aabb.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\algorithm.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\arena_allocator.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\bitset.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\block_allocator.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\body.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\broad_phase.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\compound.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\constraint_graph.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\contact.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\contact_solver.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\container.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\core.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\ctz.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\id_pool.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\island.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\joint.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\manifold.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\math_internal.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\parallel_for.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\physics_world.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\platform.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\qsort.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\recording.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\recording_ops.inl">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\recording_replay.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\world_snapshot.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\scheduler.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\sensor.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\shape.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\simd.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\solver.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\solver_set.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\table.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\verstable.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\include\box3d\base.h">
+      <Filter>include\box3d</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\include\box3d\box3d.h">
+      <Filter>include\box3d</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\include\box3d\collision.h">
+      <Filter>include\box3d</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\include\box3d\config.h">
+      <Filter>include\box3d</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\include\box3d\constants.h">
+      <Filter>include\box3d</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\include\box3d\id.h">
+      <Filter>include\box3d</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\include\box3d\math_functions.h">
+      <Filter>include\box3d</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\include\box3d\types.h">
+      <Filter>include\box3d</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Natvis Include="D:\Michael\Desktop\APIProject\FoxEngine\native\box3d\src\src\box3d.natvis">
+      <Filter>src</Filter>
+    </Natvis>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="include">
+      <UniqueIdentifier>{C1ABA7BE-FDCC-3A31-BD40-3972B29126F1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\box3d">
+      <UniqueIdentifier>{AB8F55CD-2CC2-3A1C-B183-EA2DA572773A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{9CDA8A17-0CD9-35BB-97F3-B3ECD9BDD0CB}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

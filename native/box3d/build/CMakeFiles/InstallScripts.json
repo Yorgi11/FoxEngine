@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/Michael/Desktop/APIProject/FoxEngine/native/box3d/build/cmake_install.cmake",
+		"D:/Michael/Desktop/APIProject/FoxEngine/native/box3d/build/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

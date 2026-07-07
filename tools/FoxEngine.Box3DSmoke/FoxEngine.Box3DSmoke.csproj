@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\FoxEngine.csproj" />
+    <None Include="..\..\native\box3d\build\bin\Release\box3d.dll" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

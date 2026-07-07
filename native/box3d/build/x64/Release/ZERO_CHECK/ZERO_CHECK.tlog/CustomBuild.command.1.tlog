@@ -1,0 +1,10 @@
+^D:\MICHAEL\DESKTOP\APIPROJECT\FOXENGINE\NATIVE\BOX3D\BUILD\CMAKEFILES\30CCDE08C228DF35F3625F7D7555E22D\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/Michael/Desktop/APIProject/FoxEngine/native/box3d/src -BD:/Michael/Desktop/APIProject/FoxEngine/native/box3d/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/Michael/Desktop/APIProject/FoxEngine/native/box3d/build/box3d.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
